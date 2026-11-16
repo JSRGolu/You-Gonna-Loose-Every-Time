@@ -11,8 +11,6 @@ public class Cards : MonoBehaviour
     {
         this.suit = suit;
         this.rank = rank;
-        /**
-        this.cardSprite = sprite;
-        GetComponent<Image>().sprite = sprite; **/
+        GetComponent<SpriteRenderer>().sprite = cardSprite;
     }
 }
